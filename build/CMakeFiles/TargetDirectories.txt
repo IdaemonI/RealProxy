@@ -1,3 +1,0 @@
-/home/dima/REAL_PROXY/build/CMakeFiles/proxy.dir
-/home/dima/REAL_PROXY/build/CMakeFiles/edit_cache.dir
-/home/dima/REAL_PROXY/build/CMakeFiles/rebuild_cache.dir
