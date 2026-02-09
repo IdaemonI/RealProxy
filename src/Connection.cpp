@@ -21,6 +21,7 @@ void Connection::run() {
 
   std::atomic<bool> stop{false};
 
+  // rewatch lecture about lambdas
   std::thread t1([&] { proxy::pump(client_.fd(), upstream_.fd(), stop); });
   std::thread t2([&] { proxy::pump(upstream_.fd(), client_.fd(), stop); });
 
